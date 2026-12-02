@@ -4,3 +4,9 @@
  (libraries
    iter
    aoc2026))
+
+(executable
+ (public_name day02)
+ (name day02)
+ (libraries
+   aoc2026))
