@@ -1,0 +1,6 @@
+(executable
+ (public_name day01)
+ (name day01)
+ (libraries
+   iter
+   aoc2026))
