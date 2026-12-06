@@ -2,4 +2,5 @@
 (package
   (name advent-of-code-2026)
   (depends
-    iter))
+    iter
+    angstrom))

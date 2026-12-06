@@ -22,3 +22,10 @@
  (name day04)
  (libraries
    aoc2026))
+
+(executable
+ (public_name day05)
+ (name day05)
+ (libraries
+   angstrom
+   aoc2026))
