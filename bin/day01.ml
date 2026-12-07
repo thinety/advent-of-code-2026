@@ -1,3 +1,5 @@
+open Aoc2026
+
 let solve input f =
   let open Iter in
   of_list input |> count
@@ -9,7 +11,8 @@ let solve1 input = solve input Fun.flip
 let solve2 input = solve input Fun.id
 
 let () =
-  let input = Aoc2026.read_lines () |> List.map int_of_string in
-  let solution1 = solve1 input in
-  let solution2 = solve2 input in
-  Printf.printf "%d\n%d\n" solution1 solution2
+  let input = read_lines () |> List.map int_of_string in
+  let ans = solve1 input in
+  Printf.printf "%d\n" ans;
+  let ans = solve2 input in
+  Printf.printf "%d\n" ans

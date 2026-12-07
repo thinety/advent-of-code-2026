@@ -73,6 +73,7 @@ let solve2 input =
 
 let () =
   let input = read_line () |> parse_keys in
-  let solution1 = solve1 input in
-  let solution2 = solve2 input in
-  Printf.printf "%d\n%d\n" solution1 solution2
+  let ans = solve1 input in
+  Printf.printf "%d\n" ans;
+  let ans = solve2 input in
+  Printf.printf "%d\n" ans

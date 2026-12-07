@@ -1,3 +1,5 @@
+open Aoc2026
+
 type color = Red | Orange | Yellow | Green | Blue | Violet | Any
 
 let parse_color c =
@@ -32,10 +34,11 @@ let solve2 input = input |> List.concat |> solve
 
 let () =
   let input =
-    Aoc2026.read_lines ()
+    read_lines ()
     |> List.map (fun line ->
         line |> String.to_seq |> Seq.map parse_color |> List.of_seq)
   in
-  let solution1 = solve1 input in
-  let solution2 = solve2 input in
-  Printf.printf "%d\n%d\n" solution1 solution2
+  let ans = solve1 input in
+  Printf.printf "%d\n" ans;
+  let ans = solve2 input in
+  Printf.printf "%d\n" ans

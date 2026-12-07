@@ -1,3 +1,5 @@
+open Aoc2026
+
 let is_square input points =
   points
   |> Array.fold_left
@@ -51,10 +53,11 @@ let solve2 input =
 
 let () =
   let input =
-    Aoc2026.read_lines ()
+    read_lines ()
     |> List.map (fun s -> String.to_seq s |> Array.of_seq)
     |> Array.of_list
   in
-  let solution1 = solve1 input in
-  let solution2 = solve2 input in
-  Printf.printf "%d\n%d\n" solution1 solution2
+  let ans = solve1 input in
+  Printf.printf "%d\n" ans;
+  let ans = solve2 input in
+  Printf.printf "%d\n" ans
