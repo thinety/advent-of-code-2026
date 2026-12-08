@@ -1,6 +1,6 @@
 (lang package 0.1)
 
-(dependency_hash d2fe225753bb20eec25de9726e4153d2)
+(dependency_hash 181fc6c59633fed7a0d2d5a4c7d44a91)
 
 (ocaml ocaml-base-compiler)
 
@@ -12,7 +12,7 @@
   ((source
     https://github.com/ocaml-dune/opam-repository-relocatable.git#d64df82c7e16de819a770cabf4066a06243ed80b))
   ((source
-    https://github.com/ocaml/opam-repository.git#203928edd43b28ecefe0b9006bae3ca5c628fcfb))))
+    https://github.com/ocaml/opam-repository.git#d1e76ee9acd7f5d6b7921c213f7c2c6ba5ef12ef))))
 
 (expanded_solver_variable_bindings
  (variable_values

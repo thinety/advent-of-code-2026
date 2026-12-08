@@ -1,0 +1,14 @@
+(version 0.0.9)
+
+(build
+ (all_platforms ((action (run dune build -p %{pkg-self:name} -j %{jobs})))))
+
+(depends
+ (all_platforms
+  (camlzip dune ocaml)))
+
+(source
+ (fetch
+  (url https://github.com/LaurentMazare/npy-ocaml/archive/0.0.9.tar.gz)
+  (checksum
+   sha512=d682a748fd94d077e763bab259946690aff3b4da5ff374820e79802a49dc6f75ab0d0af3a739a52538453508687c3675a29860ff36c12f2b33a0de59c8ab5b2a)))

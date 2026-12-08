@@ -1,0 +1,18 @@
+(version 1.3)
+
+(build
+ (all_platforms
+  ((action
+    (progn
+     (when %{pkg-self:dev} (run dune subst))
+     (run dune build -p %{pkg-self:name} -j %{jobs}))))))
+
+(depends
+ (all_platforms
+  (ocaml base-bigarray dune)))
+
+(source
+ (fetch
+  (url https://github.com/owlbarn/owl/releases/download/1.3/owl-1.3.tbz)
+  (checksum
+   sha512=1d44bcd9e7e4b72ad781edd5ffbca8d232183d7f5a7a02e91eefeb0d9d3a54ac2d5c36b18ddea5efc4bb729ce5810b972ab7b2baba4ec2b0f1e0deb2e5eac6d5)))
